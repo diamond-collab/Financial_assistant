@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+env/
+venv/
+
+# VSCode / PyCharm
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+
+# Env & secrets
+.env
+
+# Alembic cache
+migrations/__pycache__/
+migrations/versions/__pycache__/
+
+# Logs
+*.log
